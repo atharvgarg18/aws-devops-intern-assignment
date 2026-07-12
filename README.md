@@ -21,11 +21,23 @@ This project demonstrates:
 
 | Setting | Value |
 |---|---|
-| AMI | Ubuntu Server (latest LTS) |
-| Instance type | t2.micro (Free Tier) |
+| Instance ID | `i-0d85562e97799f92d` |
+| Instance name | `devops-intern-server` |
+| AMI | `ami-0b6d9d3d33ba97d99` — ubuntu/images/hvm-ssd-gp3/ubuntu-resolute-26.04-amd64-server-20260604 |
+| Instance type | t3.micro |
+| vCPUs | 2 |
 | Region | us-east-1 (N. Virginia) |
-| Key pair | RSA `.pem` key, created during launch |
+| VPC ID | `vpc-0bc59b7dd797c854c` |
+| Subnet ID | `subnet-054395b658d677d67` |
+| Public IPv4 | `3.82.65.139` |
+| Private IPv4 | `172.31.20.174` |
+| Public DNS | `ec2-3-82-65-139.compute-1.amazonaws.com` |
+| Key pair | `key1` (RSA `.pem`, created during launch) |
 | Security Group | `launch-wizard-1` |
+| Platform | Linux/UNIX (Ubuntu) |
+| Virtualization | hvm |
+| Boot mode | uefi-preferred |
+| IMDSv2 | Required |
 
 **Security Group inbound rules:**
 
